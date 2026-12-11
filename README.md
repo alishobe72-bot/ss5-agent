@@ -1,2 +1,2 @@
-# ss5-agent
-SS5 - my AI agent with chat, live voice, plugins, schedules and YouTube connection.
+# ss-publish
+SS PUBLISH - Build, Deploy, Host and Discover Apps
