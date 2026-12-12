@@ -1,0 +1,57 @@
+[
+  {
+    "id": "gemini-flash-lite",
+    "label": "Gemini (मुफ़्त टियर)",
+    "provider": "openai",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "api_key_env": "GEMINI_API_KEY",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "claude-sonnet",
+    "label": "Claude Sonnet",
+    "provider": "anthropic",
+    "api_key_env": "ANTHROPIC_API_KEY",
+    "model": "claude-sonnet-5-5",
+    "enabled": false,
+    "note": "पेड चाबी मिलने पर enabled को true कर दें"
+  },
+  {
+    "id": "my-openai-model",
+    "label": "OpenAI-जैसा मॉडल",
+    "provider": "openai",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "model": "PUT_MODEL_NAME_HERE"
+  },
+  {
+    "id": "gemini-image",
+    "label": "Gemini इमेज",
+    "provider": "gemini-image",
+    "kind": "image",
+    "api_key_env": "GEMINI_API_KEY",
+    "model": "gemini-3.1-flash-image-preview",
+    "enabled": false,
+    "note": "इमेज बनाना पेड है: Google AI Studio में बिलिंग चालू करके enabled को true कर दें"
+  },
+  {
+    "id": "voice-female",
+    "label": "आवाज़: महिला (Rachel)",
+    "provider": "elevenlabs",
+    "kind": "tts",
+    "gender": "female",
+    "api_key_env": "ELEVENLABS_API_KEY",
+    "voice_id": "21m00Tcm4TlvDq8ikWAM",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "id": "voice-male",
+    "label": "आवाज़: पुरुष (Adam)",
+    "provider": "elevenlabs",
+    "kind": "tts",
+    "gender": "male",
+    "api_key_env": "ELEVENLABS_API_KEY",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2"
+  }
+]
